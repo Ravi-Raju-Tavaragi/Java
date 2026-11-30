@@ -38,6 +38,16 @@ public class LoopPractice
         return isValidEXP;
     }
 
+    public static void demoSubString()
+    {
+        String str1 = "java is programming language";
+
+        System.out.println();
+        System.out.println(str1.substring(8));
+        System.out.println(str1.substring(5, 7));
+    }
+    
+    
     public static void main(String args)
     {
         for (int i = 1; i <= 10; i++) 

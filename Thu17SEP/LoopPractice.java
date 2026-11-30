@@ -48,9 +48,25 @@ public class LoopPractice
     }
 
 
+    public static void demoMatchOneDigit()
+    {
+        String a = "8";
+        System.out.println(a.matches("\\d"));
+        System.out.println("A".matches("\\d"));
+    }
+
+    //2) \w -- MATCHES ONE word
+    public static void demoMatchOneWord()
+    {
+        String a = "8";
+        System.out.println(a.matches("\\w"));
+        System.out.println("A".matches("\\w"));
+        System.out.println("@".matches("\\w"));
+        System.out.println("_".matches("\\w"));
+    }
 
 
-    
+
     
 
     public static void main(String args)

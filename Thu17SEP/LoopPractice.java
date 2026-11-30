@@ -46,8 +46,13 @@ public class LoopPractice
         System.out.println(str1.substring(8));
         System.out.println(str1.substring(5, 7));
     }
+
+
+
+
     
     
+
     public static void main(String args)
     {
         for (int i = 1; i <= 10; i++) 

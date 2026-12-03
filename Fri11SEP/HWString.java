@@ -127,6 +127,8 @@ public static char firstNonRepeatingCharaer(String str)
 
     return '\0';
 }
+
+
 public static String replaceSpaces(String str)
 {
     String result = "";

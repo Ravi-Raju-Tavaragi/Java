@@ -155,6 +155,23 @@ public class StringQST
         return count;
     }
 
+     // 5. Count words
+    static int countWors(String str)
+    {
+        int count = 0;
+
+        for(int i = 0; i < str.length(); i++)
+        {
+            if(str.charAt(i) != ' ' &&
+               (i == 0 || str.charAt(i - 1) == ' '))
+            {
+                count++;
+            }
+        }
+
+        return count;
+    }
+
     // 6. Convert lowercase to uppercase
     static String convertToUppercase(String str)
     {

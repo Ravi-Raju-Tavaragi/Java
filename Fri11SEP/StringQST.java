@@ -15,6 +15,19 @@ public class StringQST
         return count;
     }
 
+    // 1. Find string length
+    static int findLegth(String str)
+    {
+        int count = 0;
+
+        for(int i = 0; i < str.length(); i++)
+        {
+            count++;
+        }
+
+        return count;
+    }
+
     // 2. Reverse a string
     static String reverseString(String str)
     {

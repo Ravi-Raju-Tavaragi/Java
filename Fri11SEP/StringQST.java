@@ -41,6 +41,19 @@ public class StringQST
         return reverse;
     }
 
+    // 2. Reverse a string
+    static String reverseSring(String str)
+    {
+        String reverse = "";
+
+        for(int i = str.length() - 1; i >= 0; i--)
+        {
+            reverse = reverse + str.charAt(i);
+        }
+
+        return reverse;
+    }
+
     // 3. Check palindrome
     static boolean isPalindrome(String str)
     {

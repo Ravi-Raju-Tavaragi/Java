@@ -136,4 +136,58 @@ public class Node
         // Return Original Head
         return head;
     }
+
+    //============Deletion====================
+
+    // Delete At Start
+    public Node deleteAtStart(Node head)
+    {
+        // Edge Case 1 : Linked List is Empty
+        if(head == null)
+        {
+            System.out.println("Linked List is Empty");
+            return head;
+        }
+
+        // Store current head temporarily
+        Node deletedNode = head;
+
+        // Move head to next node
+        head = head.next;
+
+        // Disconnect deleted node
+        deletedNode.next = null;
+
+        return head;
+    }
+
+    // Delete At End
+    public Node deleteAtEnd(Node head)
+    {
+        // Edge Case 1 : Linked List is Empty
+        if(head == null)
+        {
+            System.out.println("Linked List is Empty");
+            return head;
+        }
+
+        // Edge Case 2 : Only One Node
+        if(head.next == null)
+        {
+            return null;
+        }
+
+        Node movingNode = head;
+
+        // Move to second-last node
+        while(movingNode.next.next != null)
+        {
+            movingNode = movingNode.next;
+        }
+
+        // Disconnect last node
+        movingNode.next = null;
+
+        return head;
+    }
 }

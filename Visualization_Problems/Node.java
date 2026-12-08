@@ -78,4 +78,62 @@ public class Node
     }
     
     
+
+    // Insert At Middle
+    public Node insertAtMiddle(Node head, int data, int position)
+    {
+        // Edge Case 1 : Position cannot be less than 1
+        if(position < 1)
+        {
+            System.out.println("Invalid Position");
+            return head;
+        }
+
+        // Create New Node
+        Node newNode = new Node();
+        newNode.data = data;
+
+        // Edge Case 2 : Empty List
+        if(head == null)
+        {
+            if(position == 1)
+            {
+                return newNode;
+            }
+
+            System.out.println("Invalid Position");
+            return head;
+        }
+
+        // Edge Case 3 : Insert at Beginning
+        if(position == 1)
+        {
+            newNode.next = head;
+            return newNode;
+        }
+
+        Node temp = head;
+        int count = 1;
+
+        // Traverse to (position - 1)th node
+        while(count < position - 1 && temp != null)
+        {
+            temp = temp.next;
+            count++;
+        }
+
+        // Edge Case 4 : Position is greater than (Length + 1)
+        if(temp == null)
+        {
+            System.out.println("Invalid Position");
+            return head;
+        }
+
+        // Connect New Node
+        newNode.next = temp.next;
+        temp.next = newNode;
+
+        // Return Original Head
+        return head;
+    }
 }

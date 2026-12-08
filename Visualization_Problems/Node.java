@@ -190,4 +190,62 @@ public class Node
 
         return head;
     }
+
+    // Delete At Middle
+    public Node deleteAtMiddle(Node head, int position)
+    {
+        // Edge Case 1 : Position cannot be less than 1
+        if(position < 1)
+        {
+            System.out.println("Invalid Position");
+            return head;
+        }
+
+        // Edge Case 2 : Linked List is Empty
+        if(head == null)
+        {
+            System.out.println("Linked List is Empty");
+            return head;
+        }
+
+        // Edge Case 3 : Delete First Node
+        if(position == 1)
+        {
+            Node deletedNode = head;
+
+            head = head.next;
+
+            deletedNode.next = null;
+
+            return head;
+        }
+
+        Node movingNode = head;
+        int count = 1;
+
+        // Move to (position - 1)th node
+        while(count < position - 1 && movingNode != null)
+        {
+            movingNode = movingNode.next;
+            count++;
+        }
+
+        // Edge Case 4 : Position is greater than list length
+        if(movingNode == null || movingNode.next == null)
+        {
+            System.out.println("Invalid Position");
+            return head;
+        }
+
+        // Store node to be deleted
+        Node deletedNode = movingNode.next;
+
+        // Skip deleted node
+        movingNode.next = deletedNode.next;
+
+        // Disconnect deleted node
+        deletedNode.next = null;
+
+        return head;
+    }
 }

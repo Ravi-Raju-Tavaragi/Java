@@ -34,5 +34,48 @@ public class Node
         System.out.println();
     }
 
+    // Insert At Start
+    public Node insertAtStart(Node head, int data)
+    {
+        Node newNode = new Node();
+        newNode.data = data;
+        newNode.next = null;
+
+        // Edge Case : Linked List is Empty
+        if(head == null)
+        {
+            return newNode;
+        }
+
+        // General Case
+        newNode.next = head;
+        return newNode;
+    }
+
+    //Insert at end
+    public Node insertAtEnd(Node head, int data)
+    {
+        Node endNode = new Node();
+        endNode.data = data;
+        endNode.next = null;
+
+        if(head == null)
+        {
+            return endNode;
+        }
+        
+        Node movingNode = head;
+
+        while (movingNode.next != null) 
+        {
+            movingNode = movingNode.next;
+        }
+
+        movingNode.next = endNode;
+        return head;
+
+
+    }
+    
     
 }

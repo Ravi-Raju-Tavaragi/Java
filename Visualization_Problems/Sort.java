@@ -62,5 +62,24 @@ public class Sort
 
     return true;
 }
+
+static void printSLL(Node head)
+    {
+        if(head == null)
+        {
+            System.out.println("List emty");
+            return ;
+        }    
+        System.out.print("head -->");
+
+        while(head != null)
+        {
+            System.out.print(head.data + "-->");
+            head = head.next;
+        }
+
+        System.out.print("null");
+    }
+
     
 }

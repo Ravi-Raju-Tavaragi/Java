@@ -81,5 +81,33 @@ static void printSLL(Node head)
         System.out.print("null");
     }
 
+
+    public static Node insertAtStart(int value, Node currenthead)
+    {
+      Node newNode = new Node();
+      newNode.data = value;
+      newNode.next = currenthead;
+    
+       return newNode;
+    }
+
+
+    //return nth node
+    static Node getNode(Node head, int n)
+    {
+        if(head == null || n <= 0)
+            return null;
+
+        int count = 1;
+        while(count <= n)
+        {
+            count = count + 1;
+            if(head == null)
+                return null;
+            else
+                head = head.next;
+        }
+        return head;
+    }
     
 }

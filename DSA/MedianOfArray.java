@@ -12,12 +12,14 @@ public class MedianOfArray {
         int index = 0;
 
         // Copy first array
-        for (int i = 0; i < nums1.length; i++) {
+        for (int i = 0; i < nums1.length; i++) 
+        {
             nums3[index++] = nums1[i];
         }
 
         // Copy second array
-        for (int i = 0; i < nums2.length; i++) {
+        for (int i = 0; i < nums2.length; i++) 
+        {
             nums3[index++] = nums2[i];
         }
 
@@ -27,12 +29,14 @@ public class MedianOfArray {
         int mid = nums3.length / 2;
 
         // Even number of elements
-        if (nums3.length % 2 == 0) {
+        if (nums3.length % 2 == 0)
+        {
             return (nums3[mid - 1] + nums3[mid]) / 2.0;
         }
 
         // Odd number of elements
-        else {
+        else 
+        {
             return nums3[mid];
         }
     }
@@ -41,7 +45,8 @@ public class MedianOfArray {
     public static double findMedianSortedArrays2(int[] nums1, int[] nums2) {
 
         // Always perform binary search on smaller array
-        if (nums1.length > nums2.length) {
+        if (nums1.length > nums2.length) 
+        {
             return findMedianSortedArrays(nums2, nums1);
         }
 
@@ -51,7 +56,8 @@ public class MedianOfArray {
         int low = 0;
         int high = m;
 
-        while (low <= high) {
+        while (low <= high) 
+        {
 
             int partition1 = (low + high) / 2;
             int partition2 = (m + n + 1) / 2 - partition1;
@@ -69,9 +75,11 @@ public class MedianOfArray {
                     ? Integer.MAX_VALUE : nums2[partition2];
 
             // Correct partition found
-            if (maxLeft1 <= minRight2 && maxLeft2 <= minRight1) {
+            if (maxLeft1 <= minRight2 && maxLeft2 <= minRight1) 
+            {
 
-                if ((m + n) % 2 == 0) {
+                if ((m + n) % 2 == 0) 
+                {
                     return (Math.max(maxLeft1, maxLeft2)
                           + Math.min(minRight1, minRight2)) / 2.0;
                 }
@@ -80,12 +88,14 @@ public class MedianOfArray {
             }
 
             // Move binary search left
-            else if (maxLeft1 > minRight2) {
+            else if (maxLeft1 > minRight2) 
+            {
                 high = partition1 - 1;
             }
 
             // Move binary search right
-            else {
+            else 
+            {
                 low = partition1 + 1;
             }
         }

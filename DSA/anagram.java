@@ -50,5 +50,15 @@ class Solution {
 
         return true;
     }
+
+
+    public static void main(String[] args) 
+    {
+        String str1 = "abbsbabab";
+        String str2 = "bahsghdhd";
+
+        System.out.println();
+        
+    }
 }
 

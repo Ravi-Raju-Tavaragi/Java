@@ -4,7 +4,7 @@ package DSA;
 import java.util.HashMap;
 
 class Solution {
-    public boolean isAnagram(String s, String t) {
+    public static boolean isAnagram(String s, String t) {
 
         // Step 1: Check lengths
         if(s.length() != t.length()) {
@@ -57,7 +57,7 @@ class Solution {
         String str1 = "abbsbabab";
         String str2 = "bahsghdhd";
 
-        System.out.println();
+        System.out.println(isAnagram(str1, str2));
         
     }
 }
